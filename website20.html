@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Green Leaf Nursery</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4fff4;
+      color:#333;
+    }
+
+    header{
+      background:#2e7d32;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    nav{
+      margin-top:10px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    .hero{
+      height:400px;
+      background:url('https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?q=80&w=1200') center/cover;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+    }
+
+    .hero-content{
+      background:rgba(0,0,0,0.5);
+      padding:30px;
+      border-radius:10px;
+    }
+
+    .hero h1{
+      font-size:48px;
+      margin-bottom:10px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:15px;
+      padding:12px 25px;
+      background:#4caf50;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+    }
+
+    .plants{
+      padding:50px 20px;
+      text-align:center;
+    }
+
+    .plants h2{
+      margin-bottom:30px;
+      color:#2e7d32;
+    }
+
+    .plant-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .plant-card{
+      background:white;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .plant-card:hover{
+      transform:translateY(-5px);
+    }
+
+    .plant-card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .plant-info{
+      padding:20px;
+    }
+
+    .plant-info h3{
+      margin-bottom:10px;
+    }
+
+    .price{
+      color:#388e3c;
+      font-size:20px;
+      margin-bottom:10px;
+    }
+
+    button{
+      padding:10px 20px;
+      background:#2e7d32;
+      color:white;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:#1b5e20;
+    }
+
+    .about{
+      padding:50px 20px;
+      background:white;
+      text-align:center;
+    }
+
+    .contact{
+      padding:50px 20px;
+      text-align:center;
+    }
+
+    footer{
+      background:#2e7d32;
+      color:white;
+      text-align:center;
+      padding:15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Green Leaf Nursery</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#plants">Plants</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Bring Nature Home</h1>
+      <p>Beautiful Plants for Your Home & Garden</p>
+      <a href="#plants" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <section class="plants" id="plants">
+    <h2>Our Popular Plants</h2>
+
+    <div class="plant-container">
+
+      <div class="plant-card">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=800" alt="Indoor Plant">
+        <div class="plant-info">
+          <h3>Indoor Plant</h3>
+          <p class="price">₹499</p>
+          <button>Buy Now</button>
+        </div>
+      </div>
+
+      <div class="plant-card">
+        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=800" alt="Succulent">
+        <div class="plant-info">
+          <h3>Succulent Plant</h3>
+          <p class="price">₹299</p>
+          <button>Buy Now</button>
+        </div>
+      </div>
+
+      <div class="plant-card">
+        <img src="https://images.unsplash.com/photo-1463936575829-25148e1db1b8?q=80&w=800" alt="Flower Plant">
+        <div class="plant-info">
+          <h3>Flower Plant</h3>
+          <p class="price">₹699</p>
+          <button>Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+      Green Leaf Nursery provides healthy indoor and outdoor plants,
+      gardening accessories, and eco-friendly products for plant lovers.
+    </p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: greenleaf@gmail.com</p>
+    <p>Phone: +91 98765 43210</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Green Leaf Nursery | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
